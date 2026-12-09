@@ -1,5 +1,7 @@
 # mulbound
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24996393.svg)](https://doi.org/10.5281/zenodo.24996393)
+
 A small reference implementation of the maximum undetectable understatement
 (MUL) of Value-at-Risk (VaR) backtests, by Sarthak Gupta.
 
@@ -84,8 +86,8 @@ parity check against a separate bisection solver when it is importable.
 
 ## Citation
 
-If you use mulbound, please cite it (see `CITATION.cff`; the DOI is on the
-Zenodo record linked above).
+If you use mulbound, please cite it (see `CITATION.cff`; DOI
+[10.5281/zenodo.24996393](https://doi.org/10.5281/zenodo.24996393)).
 
 Author: Sarthak Gupta, [sarthakgpt.com](https://sarthakgpt.com),
 ORCID [0009-0001-0028-0028](https://orcid.org/0009-0001-0028-0028).
