@@ -1,0 +1,9 @@
+{
+  "title": "mulbound: maximum undetectable understatement of VaR backtests",
+  "upload_type": "software",
+  "description": "A reference implementation of the maximum undetectable understatement (MUL) of Value-at-Risk backtests: the largest fraction by which a VaR series could be scaled down and still pass the Kupiec, Christoffersen and Basel traffic light backtests.",
+  "creators": [{ "name": "Gupta, Sarthak", "orcid": "0009-0001-0028-0028" }],
+  "license": "MIT",
+  "keywords": ["value-at-risk", "backtesting", "kupiec", "christoffersen", "basel"],
+  "access_right": "open"
+}

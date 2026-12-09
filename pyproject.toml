@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mulbound"
+version = "0.1.0"
+description = "Maximum undetectable understatement (MUL) of Value-at-Risk backtests."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sarthak Gupta" }]
+license-files = ["LICENSE"]
+keywords = ["value-at-risk", "backtesting", "kupiec", "christoffersen", "basel"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Office/Business :: Financial",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mulbound"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.urls]
+Homepage = "https://github.com/sarthakguptaquant/mulbound"
+Source = "https://github.com/sarthakguptaquant/mulbound"
+Issues = "https://github.com/sarthakguptaquant/mulbound/issues"
+Related = "https://github.com/bashtage/arch"

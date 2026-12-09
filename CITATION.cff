@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "mulbound: maximum undetectable understatement of VaR backtests"
+type: software
+version: 0.1.0
+date-released: 2026-12-08
+license: MIT
+authors:
+  - family-names: Gupta
+    given-names: Sarthak
+    orcid: "https://orcid.org/0009-0001-0028-0028"
+repository-code: "https://github.com/sarthakguptaquant/mulbound"
+url: "https://sarthakgpt.com"
+abstract: >-
+  A reference implementation of the maximum undetectable understatement (MUL)
+  of Value-at-Risk backtests: the largest fraction by which a VaR series could
+  be scaled down and still pass the Kupiec, Christoffersen and Basel traffic
+  light backtests.
+keywords:
+  - value-at-risk
+  - backtesting
