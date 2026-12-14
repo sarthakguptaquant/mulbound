@@ -4,10 +4,10 @@ How far can a VaR model understate risk and still pass the standard backtests?
 This package is a small reference implementation of that measure.
 
 The canonical, maintained implementation of the VaR backtests (Kupiec,
-Christoffersen, Basel traffic light) and of ``max_undetectable_understatement``
-is ``arch.univariate`` in the arch package, version 9.0 and later
-(Sheppard and contributors, https://github.com/bashtage/arch). Use and cite arch
-for production work; ``mulbound`` is for citation of the method and for
+Christoffersen, Basel traffic light) is ``arch.univariate`` in the arch package
+from version 9.0 (Sheppard and contributors, https://github.com/bashtage/arch).
+``max_undetectable_understatement`` is merged on arch's main branch (PR 1015)
+and is not yet in a tagged arch release. Use and cite arch for production work; ``mulbound`` is for citation of the method and for
 standalone reproduction with numpy and scipy only.
 """
 
@@ -21,7 +21,7 @@ from .tests import (
     traffic_light,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __author__ = "Sarthak Gupta"
 
 __all__ = [

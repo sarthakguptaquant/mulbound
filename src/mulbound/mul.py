@@ -45,8 +45,9 @@ def max_undetectable_understatement(
 
     The backtests themselves are standard. Their canonical, maintained
     implementation is ``arch.univariate`` in arch (>= 9.0, Sheppard and
-    contributors, https://github.com/bashtage/arch), which also provides
-    ``max_undetectable_understatement``. Cite arch for the backtests.
+    contributors, https://github.com/bashtage/arch). This function is merged
+    on arch's main branch (PR 1015) and is not yet in a tagged arch release.
+    Cite arch for the backtests.
 
     Parameters
     ----------

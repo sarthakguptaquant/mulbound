@@ -62,10 +62,11 @@ to detect than this number suggests.
 
 ## Related: arch.univariate.backtest
 
-The canonical, maintained home of these backtests and of
-`max_undetectable_understatement` is `arch.univariate` in the
-[arch](https://github.com/bashtage/arch) package, version 9.0 and later. Use
-and cite arch for production work. This package exists so the method can be
+The standard backtests are in `arch.univariate` in the
+[arch](https://github.com/bashtage/arch) package from version 9.0.
+`max_undetectable_understatement` is merged on arch's main branch
+([PR 1015](https://github.com/bashtage/arch/pull/1015)) and is not yet in a
+tagged arch release. Use and cite arch for production work. This package exists so the method can be
 cited and reproduced with numpy and scipy only.
 
 ## Install

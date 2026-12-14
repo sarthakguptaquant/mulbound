@@ -5,8 +5,8 @@ the VaR, ``-returns > var``. ``tail_prob`` is the probability of an exception
 the VaR is designed for: 0.05 for a 95% VaR, 0.01 for a 99% VaR.
 
 These tests are standard and are not new. The canonical, maintained home of
-these backtests is ``arch.univariate`` in the arch package (version 9.0 and
-later), by Kevin Sheppard and contributors, which is what to use in production
+these backtests is ``arch.univariate`` in the arch package (from version 9.0),
+by Kevin Sheppard and contributors, which is what to use in production
 (Sheppard, K. arch: Python package for ARCH models,
 https://github.com/bashtage/arch). This module exists so that
 :func:`mulbound.max_undetectable_understatement` is self-contained and
