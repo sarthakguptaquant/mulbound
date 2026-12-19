@@ -93,6 +93,11 @@ If you use mulbound, please cite it (see `CITATION.cff`; DOI
 Author: Sarthak Gupta, [sarthakgpt.com](https://sarthakgpt.com),
 ORCID [0009-0001-0028-0028](https://orcid.org/0009-0001-0028-0028).
 
+## Contributing
+
+See `CONTRIBUTING.md` for how to report a problem or propose a change, and
+`SUPPORT.md` for questions. Changes are listed in `CHANGELOG.md`.
+
 ## License
 
 MIT. See `LICENSE`.

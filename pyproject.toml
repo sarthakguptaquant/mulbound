@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mulbound"
-version = "0.1.1"
+version = "0.1.2"
 description = "Maximum undetectable understatement (MUL) of Value-at-Risk backtests."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -36,4 +36,5 @@ testpaths = ["tests"]
 Homepage = "https://github.com/sarthakguptaquant/mulbound"
 Source = "https://github.com/sarthakguptaquant/mulbound"
 Issues = "https://github.com/sarthakguptaquant/mulbound/issues"
+Changelog = "https://github.com/sarthakguptaquant/mulbound/blob/main/CHANGELOG.md"
 Related = "https://github.com/bashtage/arch"
